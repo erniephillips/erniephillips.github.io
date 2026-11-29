@@ -382,6 +382,25 @@ p + p {
     font-size: 0.76rem;
 }
 
+.hero-product-group {
+    overflow: hidden;
+    background: #17191c;
+}
+
+.hero-product-group .hero-media {
+    width: min(86%, 86rem);
+    object-fit: contain;
+    object-position: right bottom;
+}
+
+.hero-product-group::before {
+    background: linear-gradient(90deg, #17191c 11%, #17191cec 30%, #17191c7a 51%, transparent 68%);
+}
+
+.hero-product-group .hero-caption {
+    background: #17191ce8;
+}
+
 .hero :focus-visible,
 .closing :focus-visible,
 .site-footer :focus-visible {
@@ -1007,5 +1026,33 @@ p + p {
 
     .hero-review {
         font-size: 0.76rem;
+    }
+}
+
+@media (min-width: 661px) and (max-width: 950px) {
+    .hero-product-group .hero-copy {
+        max-width: 27rem;
+    }
+}
+
+@media (max-width: 660px) {
+    .hero-product-group {
+        --group-photo-height: clamp(10.5rem, 56vw, 16rem);
+    }
+
+    .hero-product-group .hero-inner {
+        padding-block-end: calc(var(--group-photo-height) + 0.5rem);
+    }
+
+    .hero-product-group .hero-media {
+        inset: auto 0 0;
+        width: 100%;
+        height: var(--group-photo-height);
+        object-fit: cover;
+        object-position: right 32%;
+    }
+
+    .hero-product-group::before {
+        display: none;
     }
 }
