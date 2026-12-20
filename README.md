@@ -1,6 +1,6 @@
 # EPATA LLC
 
-Static website for EPATA LLC in New Jersey. The homepage leads with custom 3D printing, mechanical CAD, replacement parts, prototypes, and small batches. Separate pages cover printing services, finished projects, web and automation services, and inquiries.
+Static website for EPATA LLC in New Jersey. The homepage introduces the business's 3D printing, CAD, website, and AI workflow services. Separate pages cover printing services, finished projects, web and automation services, and inquiries.
 
 ## Preview
 
